@@ -1,0 +1,20 @@
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 构建产物
+build/
+dist/
+work/
+*.app/
+
+# 图标生成物（gen_icon.py 生成，不入库）
+icon.png
+icon.icns
+icon.iconset/
